@@ -1,19 +1,44 @@
-## To do list / Tarefas a fazer
+# 📋 To-Do List em Java
 
-Um projeto simples de Lista de Tarefas (To-Do List) sendo desenvolvido em Java, com foco em prática de POO (Programação Orientada a Objetos) e organização de código.
-O objetivo é permitir que o usuário crie, visualize, conclua e remova tarefas de forma prática pelo terminal.
+Este projeto é uma aplicação simples de **lista de tarefas (To-Do List)** desenvolvida em **Java**, com interação via terminal.
 
-## Folder Structure
+Foi desenvolvido como parte de um **trabalho acadêmico da FATEC**, com o objetivo de praticar conceitos fundamentais de programação orientada a objetos e manipulação de listas.
 
-The workspace contains two folders by default, where:
+---
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## 🚀 Funcionalidades
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- ✅ Adicionar novas tarefas  
+- 📄 Listar tarefas cadastradas  
+- ✔️ Marcar tarefas como concluídas  
+- 🗑️ Remover tarefas da lista  
+- 🎮 Interface interativa via terminal  
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+---
 
-## Dependency Management
+## 🛠️ Tecnologias utilizadas
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Java  
+- Programação Orientada a Objetos (POO)  
+- `ArrayList` para armazenamento das tarefas  
+- `Scanner` para entrada de dados  
+
+---
+
+## 📂 Estrutura do projeto
+
+```bash
+src/
+ ├── App.java                # Classe principal (execução do programa)
+ ├── Tarefa.java            # Classe que representa uma tarefa
+ └── GereciadorTarefas.java # Classe responsável pela lógica da aplicação
+```
+
+## 📚 Conceitos aplicados
+
+- Criação de classes e objetos
+- Construtores
+- Encapsulamento básico
+- Estruturas de repetição (while, for)
+- Estruturas condicionais (if, switch)
+- Manipulação de listas com ArrayList
