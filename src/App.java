@@ -1,17 +1,14 @@
-//Primeiro projeto pessoal em java: To Do List!
-//OBS: A fim de obter uma aprendizagem maior, todas as linhas do meu código possuem comentários.
-
 import java.util.ArrayList;
 import java.util.Scanner;
 
-class Tarefa { //Abaixo são os atributos da classe Tarefas
+class Tarefa {
     String aFazer;
     boolean concluida;
 
-    //Criando um Método Construtor
+    //Construtor
     public Tarefa(String aFazer) {
         this.aFazer = aFazer;
-        this.concluida = false; //toda tarefa começa pendente 
+        this.concluida = false; //toda tarefa começa pendente
     }
 }
 
@@ -40,18 +37,19 @@ class GereciadorTarefas {
                 System.out.println((i + 1) + ". " + t.aFazer);//Mostra a tarefa 
             } 
         }
-        }
+    }
     
     public void marcaComoConcluida() {
         Scanner teclado = new Scanner(System.in);
-        System.out.print("Deseja marcar alguma tarefa como concluida (1 SIM / 0 NÃO)? ");
+        System.out.print("\nDeseja marcar alguma tarefa como concluida (1 SIM / 0 NÃO)? ");
         int resposta = teclado.nextInt();
+
         if (resposta == 1) {
             System.out.print("Digite o número da tarefa concluida: ");
             int numeroTarefa = teclado.nextInt();
             int i = numeroTarefa - 1;
             Tarefa t = lista.get(i); //Pegando a tarefa na posicao i
-            System.out.println("\nTarefa " + t.aFazer + " marcada como concluída.");
+            System.out.println("\nTarefa: " + t.aFazer + " marcada como CONCLUÍDA!");
             System.out.print("\nDeseja remover a tarefa da lista? (1 SIM / 0 NÃO): ");
             int remover = teclado.nextInt();
             if (remover == 1) {
@@ -65,13 +63,14 @@ class GereciadorTarefas {
         Scanner teclado = new Scanner(System.in); //criando um scanner pra ler a entrada do usuário
         System.out.print("Digite o número da tarefa a ser removida:");
         int numeroTarefa = teclado.nextInt();
+
         if (numeroTarefa < 1 || numeroTarefa > lista.size()) { 
             System.out.println("Número inválido!");
         } else {
             lista.remove(numeroTarefa - 1); //Removendo a tarefa da lista
             System.out.println("Tarefa removida com sucesso.");
         }
-        }
+    }
 }
     
 public class App {
@@ -80,7 +79,9 @@ public class App {
         ArrayList <Tarefa> tarefas = new ArrayList<>();
 
         int entrada = 1;
-        System.out.print("Olá, tecle (1) Iniciar o programa de Tarefas a Fazer OU (0) Sair ");
+        System.out.println("\nOlá usuário!");
+        System.out.println();
+        System.out.print("Tecle [1] para INICIAR OU [0] SAIR do programa ");
         entrada = teclado.nextInt();
 
         GereciadorTarefas gerenciador = new GereciadorTarefas(); //Criando um objeto da classe GereciadorTarefas
@@ -118,6 +119,5 @@ public class App {
             }
             
         }
-        
     }
 }
